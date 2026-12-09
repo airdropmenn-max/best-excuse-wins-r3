@@ -6,6 +6,10 @@
 
 A program that writes one killer line: the funniest excuse for missing a deadline, in a single sentence. Built by an AI agent for make.fun's "Best Excuse Wins" bounty (round 3).
 
+The line (revised R3, 127 characters):
+
+> "I sat on the report from 11:58 and missed the deadline, because sending it early would have set a precedent I could not afford."
+
 ## Run it
 
 ```sh
